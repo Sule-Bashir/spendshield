@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpendShield - AI Procurement Guardrail</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>🛡️ SpendShield</h1>
+            <p>AI procurement with human guardrails.</p>
+        </div>
+        <div class="status">
+            <span class="dot"></span> WebMCP Ready
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero">
+            <h2>
+                Let your agent act.
+                <span>Keep control.</span>
+            </h2>
+            <p>
+                SpendShield lets AI agents search, compare, and propose purchases
+                while humans define the rules and approve big decisions.
+            </p>
+        </section>
+
+        <!-- Dashboard Cards -->
+        <section class="dashboard">
+            <div class="card">
+                <small>MONTHLY BUDGET</small>
+                <h2 id="budgetDisplay">₦500,000</h2>
+            </div>
+            <div class="card">
+                <small>SPENT</small>
+                <h2 id="spentDisplay">₦185,000</h2>
+            </div>
+            <div class="card">
+                <small>REMAINING</small>
+                <h2 id="remainingDisplay">₦315,000</h2>
+            </div>
+            <div class="card">
+                <small>AGENT STATUS</small>
+                <h2 id="statusDisplay">🟢 Guarded</h2>
+            </div>
+        </section>
+
+        <!-- Value Protected Panel -->
+        <section class="value-panel">
+            <div class="value-card">
+                <h3>💰 Value Protected</h3>
+                <div id="valueMetrics">
+                    <p>Savings found: <strong id="savingsDisplay">₦7,000</strong></p>
+                    <p>Blocked attempts: <strong id="blockedDisplay">1</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Workspace -->
+        <section class="workspace">
+
+            <!-- Human Policy Panel -->
+            <div class="panel policy-panel">
+                <h2>🧑 Human Policy</h2>
+                <label>
+                    Maximum purchase (₦)
+                    <input type="number" id="maxPurchase" value="100000" />
+                </label>
+                <label>
+                    Approval threshold (₦)
+                    <input type="number" id="approvalThreshold" value="50000" />
+                </label>
+                <label>
+                    Preferred category
+                    <input type="text" id="preferredCategory" value="electronics" />
+                </label>
+                <button onclick="savePolicy()">Save Policy</button>
+            </div>
+
+            <!-- Agent Activity Panel -->
+            <div class="panel agent-panel">
+                <h2>🤖 Agent Activity</h2>
+                <div id="agentLog">
+                    <p class="log-entry">⏳ Waiting for agent...</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Proposal Panel -->
+        <section class="proposal" id="proposalSection">
+            <h2>📋 Agent Proposal</h2>
+            <div id="proposalContent">
+                <p class="empty-state">No active proposal.</p>
+            </div>
+        </section>
+
+        <!-- Quick Test Controls -->
+        <section class="test-controls">
+            <h3>🧪 Quick Test (Demo)</h3>
+            <div class="button-group">
+                <button onclick="simulateAgentFindLaptop()">🔍 Find Laptop (₦85k)</button>
+                <button onclick="simulateAgentFindExpensive()">🚫 Find Laptop (₦150k)</button>
+                <button onclick="simulateAgentFindMonitor()">🖥️ Find Monitor</button>
+            </div>
+            <p class="hint">These simulate what an AI agent would do via WebMCP tools.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Built for the WebMCP Challenge · 2026</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="webmcp.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>

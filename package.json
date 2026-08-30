@@ -1,0 +1,12 @@
+{
+  "name": "spendshield",
+  "version": "1.0.0",
+  "description": "AI procurement guardrail with WebMCP",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve"
+  },
+  "keywords": ["webmcp", "ai", "procurement", "guardrail"],
+  "author": "",
+  "license": "MIT"
+}
